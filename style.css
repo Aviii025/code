@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.qa-item {
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 6px;
+    width: 60%;
+}
+
+.question {
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+}
+
+.answer {
+    display: none;
+    margin-top: 10px;
+    color: #333;
+}
+
+.qa-item.active .answer {
+    display: block;
+}
+
+.icon {
+    font-weight: bold;
+}
